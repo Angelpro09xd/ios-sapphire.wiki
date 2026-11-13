@@ -10,6 +10,10 @@ Run the installer and choose **Install iOS from scratch**, keeping the **same st
 Some versions (like **0.1.8**) change iOS system files and launchd's job cache that older installs already modified;
 for those the release notes ask for a clean install — it is the tested path.
 
+> **0.1.8: reboot iOS once more after the first boot** (or after updating). Some fixes (home-screen edit mode,
+> Settings hang, Wi-Fi at boot) are in launchd's boot cache, which iOS reads before the update is applied at boot;
+> they take effect from the second boot.
+
 ## Update mode (iOS, its apps and data kept)
 1. In iOS open the **Android** app and tap **Update Sapphire** — the phone restarts into OrangeFox.
    (From Android: *Sapphire Dual Boot → Tools → Recovery*. Or press **Volume up** while the Sapphire boot screen is up.)

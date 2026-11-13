@@ -1,6 +1,10 @@
 # Release notes
 
 ## v0.1.8-test — install from scratch
+> **0.1.8: reboot iOS once more after the first boot** (or after updating). Some fixes (home-screen edit mode,
+> Settings hang, Wi-Fi at boot) are in launchd's boot cache, which iOS reads before the update is applied at boot;
+> they take effect from the second boot.
+
 - **Wi-Fi works seconds after boot** (it took ~5 minutes): the kernel publishes the network-stack service configd waited for.
 - **The Wi-Fi list refreshes**: networks that are gone are forgotten, new ones are listed even in crowded places.
 - **Bluetooth finds and connects devices** (headphones tested).
